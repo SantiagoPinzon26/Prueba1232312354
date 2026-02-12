@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="70C9294D-49AC-1112-6FC0-386EEF35F41B" name="Startup">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>D047AA18-345A-3F84-1168-917E2923E9F2</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="nombre" id="7563E351-C9D1-DB79-00E7-EAF5559028CF">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>2C0A392C-6913-D2F1-ECA4-1B0F33597434</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id" id="14FF4053-C77A-7BC5-C6B1-C9E56BB5CA36">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>4E8C83F6-EF93-6C61-C62F-E4BB4C52C627</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_creacion" id="E8924746-CE63-0024-570A-D4C374B95591">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>9A7F80BB-9B52-8F7E-539A-BE8818943EB1</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="puntaje" id="51365C14-0759-34C6-9ABA-117FD31E9795">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>A6FA6289-7A80-F4A0-0973-D1236D107C92</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT021</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Emprendedor_Emprendedor_ID" id="F504DDDF-34DF-53B4-8E64-51BF8768FABB">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FE2DCD4B-B75E-D5AE-3FBE-6942098E178B" referredColumn="420E9100-DC41-8220-EA24-D087D67694AC"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2C3B3D8F-36EE-84EB-56DF-918F06F7A0F8" name="Startup_PK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>24698A4B-3E88-E104-61E0-6319A70D155B</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="14FF4053-C77A-7BC5-C6B1-C9E56BB5CA36"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="21A14C6E-91F0-1E42-5747-97DC8F03E515" name="Startup_Emprendedor_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>FE478919-2E56-35C8-8DE1-6F8B8F5A70B3</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F504DDDF-34DF-53B4-8E64-51BF8768FABB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

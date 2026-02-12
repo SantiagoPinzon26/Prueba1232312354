@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F351CB93-895A-1C09-1D77-3A2AF8A38C17" name="Equipo_Fundador">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>9C4EC36B-D0F2-19FC-1052-6D96469349C0</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Nombre" id="9015F947-D1DC-3AE4-CA97-75F88FBA17B4">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>A09630AA-C115-0359-D70C-C88C1F6D819A</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ciudad" id="72813168-ADB3-505D-813F-3426C2FBDE22">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>609F5657-3026-BFBE-8745-00FABE9A2211</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="categoria" id="E765D293-B08F-826D-CE01-39D4A03A639B">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>B127FADF-3A4D-834E-4303-54C554B6A367</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad_logros" id="0F07CEC7-4A43-773A-01E6-E201DCF066AA">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>23D7EA30-DC56-1B67-33AC-EA45A3F6BD62</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Equipo_Fundador_ID" id="51D9A3C9-A33D-9145-1CAE-9E652686BF9E">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="36DCA0E4-F788-A54B-3B42-98011CD6C17E" name="Equipo_Fundador_PK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="51D9A3C9-A33D-9145-1CAE-9E652686BF9E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

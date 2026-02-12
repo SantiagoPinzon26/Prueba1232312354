@@ -1,0 +1,45 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F88C09C8-4B69-18E8-4A1B-F78D0CCCE7A7" name="Medio pago">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:10:30 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="entidad" id="7571FC97-306D-389E-7975-90656761ABFE">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:10:41 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo" id="2A135CEC-75A0-C287-F474-9C5F1BCE8C23">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:10:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

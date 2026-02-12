@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7ED562DE-3DA0-A97E-EE05-96CEC8E43F9E" name="Emprendedor">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>6D803AA5-CAB1-E966-A7A5-64A210011F48</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Nombre_1" id="2A004E1A-FD37-0D2F-D651-114234CFFAF4">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>3AF61C29-51D4-F1F4-F8C0-41CA946E586A</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Apellido" id="EC88F019-9BEC-5610-9AFF-71E383FFBCE7">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>EADE02E7-1CC4-AB9B-B0D0-6C1757A86A4F</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Edad" id="71AD098B-F98A-1D58-E9A8-795E3D8A9A49">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>AA3D2CCE-2F29-295B-9357-3E35B9CC61D7</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Fecha_Nacimiento" id="DEE705D8-ABA5-F4F7-2147-B28E900167D5">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>22ADA81C-410E-BC56-AB47-6D9909186720</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nit" id="8E3F7DCD-1218-E927-A535-536677E7E6FC">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>ED4361D8-D578-4CC8-521C-BE1DD86592AC</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Mentor" id="1B1954C4-3462-592B-5CE4-EA4DFD5E6952">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>E6B9DB94-5EBC-9CAF-95CF-04D13556D458</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Emprendedor_ID" id="420E9100-DC41-8220-EA24-D087D67694AC">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+<Column name="Emprendedor_Emprendedor_ID" id="D6B0360C-25D0-AB52-234A-965E98B8992B">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="280F0146-2E68-3B13-CC7F-018704198105" referredColumn="420E9100-DC41-8220-EA24-D087D67694AC"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="968FB25A-02E3-7B4A-2E2F-DA14759146EB" name="Emprendedor_PK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="420E9100-DC41-8220-EA24-D087D67694AC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9132A97C-30E6-C4BD-DBA5-2CF5A72B2F10" name="Emprendedor__IDX">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>C905FE87-C889-ADD2-F1FD-13004A388399</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="D6B0360C-25D0-AB52-234A-965E98B8992B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3BED9C4F-F911-5317-D096-724783AE740A" name="Emprendedor_Emprendedor_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>C905FE87-C889-ADD2-F1FD-13004A388399</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D6B0360C-25D0-AB52-234A-965E98B8992B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

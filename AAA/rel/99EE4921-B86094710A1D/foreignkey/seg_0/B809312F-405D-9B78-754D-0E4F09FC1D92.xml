@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B809312F-405D-9B78-754D-0E4F09FC1D92" containerWithKeyObject="BD285BB1-4345-D4CD-FDB7-F1535075B0BD" localFKIndex="4EA9D987-8D51-77DC-B738-F4D1B381155F" name="Programa_Acelerador_Evento_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>9F490164-8285-D461-8197-2BACEEB1CBCA</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<referredTableLongName>Evento</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>06C50349-E24F-21A7-05C2-C76441DE808E</referredTableID>
+<keyObject>4DB73C8E-9F95-2C74-D187-01B0241E0AD2</keyObject>
+<referredKeyID>4DB73C8E-9F95-2C74-D187-01B0241E0AD2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Evento_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

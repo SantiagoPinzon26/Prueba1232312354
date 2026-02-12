@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="997E2910-EC49-E983-AAE4-0658A82C5566" name="Relation_1">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Emprendedor_Emprendedor_ID" id="10C19E91-2EA4-A09A-1228-8488579CDC0F">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="36FD8C66-196A-2A5A-C72B-FF32B4424E47" referredColumn="420E9100-DC41-8220-EA24-D087D67694AC"/>
+</associations>
+</Column>
+<Column name="Medio_pago_Medio_pago_ID" id="221ECB13-0894-C981-297B-1C0FC0787F98">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="82AD2CE2-3ACE-A227-1673-C1342A527F0F" referredColumn="2DD0B568-0206-FB13-A1E7-EFDFEAC538E0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EACE6E5E-3B5B-F1EE-C50D-987143C92E32" name="Relation_1_PK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="10C19E91-2EA4-A09A-1228-8488579CDC0F"/>
+<colUsage columnID="221ECB13-0894-C981-297B-1C0FC0787F98"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AD59C412-1EBA-B565-10C6-968B3732A9E8" name="Relation_1_Emprendedor_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>4B77C91B-1B48-2D11-F314-A9AC6647AA96</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="10C19E91-2EA4-A09A-1228-8488579CDC0F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9ABAD00-0846-3AE1-B49B-4B7CD3C0D368" name="Relation_1_Medio_pago_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>4B77C91B-1B48-2D11-F314-A9AC6647AA96</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="221ECB13-0894-C981-297B-1C0FC0787F98"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

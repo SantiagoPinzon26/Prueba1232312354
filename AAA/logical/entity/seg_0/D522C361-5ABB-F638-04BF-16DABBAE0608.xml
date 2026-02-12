@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D522C361-5ABB-F638-04BF-16DABBAE0608" name="Evento">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:07:21 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ubicacion" id="2BA99C5F-2E75-07BC-3F78-452C80A1A1AF">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:07:29 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion" id="1DD53E08-7583-DEF0-6B6C-DC18E30D90F2">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:07:41 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha inicio" id="D1441665-3DDE-BDA2-D1E9-BFFF5E1165AC">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:07:53 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha final" id="E6AE90AC-8EC2-FB05-FBC7-B3F2F280A6D4">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:08:03 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

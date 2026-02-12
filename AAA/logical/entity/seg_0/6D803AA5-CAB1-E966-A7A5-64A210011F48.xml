@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6D803AA5-CAB1-E966-A7A5-64A210011F48" name="Emprendedor">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:01:21 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Nombre_1" id="3AF61C29-51D4-F1F4-F8C0-41CA946E586A">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:01:33 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Apellido" id="EADE02E7-1CC4-AB9B-B0D0-6C1757A86A4F">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:01:33 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Edad" id="AA3D2CCE-2F29-295B-9357-3E35B9CC61D7">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:01:33 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Fecha_Nacimiento" id="22ADA81C-410E-BC56-AB47-6D9909186720">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:01:33 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nit" id="ED4361D8-D578-4CC8-521C-BE1DD86592AC">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:03:28 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Mentor" id="E6B9DB94-5EBC-9CAF-95CF-04D13556D458">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:03:37 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<engineerTo>
+<item key="99EE4921-2672-5672-1CE0-B86094710A1D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

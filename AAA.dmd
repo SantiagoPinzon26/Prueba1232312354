@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="AAA" id="BC404285-C12C-1DC1-EE42-8226E9F06743" version="3.5">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 00:55:56 UTC</createdTime>
+<ownerDesignName>DiagramaC</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>BC404285-C12C-1DC1-EE42-8226E9F06743</designId>
+</OSDM_Design>

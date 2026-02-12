@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8D6FBF54-7C86-46C5-DEAD-AB3258BBF3BD" containerWithKeyObject="0D1B14AB-DBCD-84E8-207A-4816CA75025E" localFKIndex="90E8E3E9-6CCF-3B99-665E-04B81F510145" name="Postulacion_Programa_Acelerador_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>7945073D-83BE-E707-0821-70A63D0CBD60</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<referredTableLongName>Programa_Acelerador</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BD285BB1-4345-D4CD-FDB7-F1535075B0BD</referredTableID>
+<keyObject>DD7CA6E0-F0C8-36C8-A6A4-61703E34702D</keyObject>
+<referredKeyID>DD7CA6E0-F0C8-36C8-A6A4-61703E34702D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Programa_Acelerador_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

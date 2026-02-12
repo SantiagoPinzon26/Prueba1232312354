@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2E313F01-8488-907F-0A41-127B4B498D7F" name="Relation_4">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Emprendedor_Emprendedor_ID" id="1587C931-7E52-30A4-2D50-3336C214576B">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C0BBDEDC-058D-FEFE-6AF2-16B5CE4932AD" referredColumn="420E9100-DC41-8220-EA24-D087D67694AC"/>
+</associations>
+</Column>
+<Column name="Equipo_Fundador_Equipo_Fundador_ID" id="9CA6A5C9-2C54-865D-8597-026CA43AD24F">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5ED865EF-62F6-DF07-F7E5-1B39BDDE95D2" referredColumn="51D9A3C9-A33D-9145-1CAE-9E652686BF9E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="570E343C-DF52-ABD5-0EAC-AD7A63054731" name="Relation_4_PK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<ownerDesignName>AAA</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1587C931-7E52-30A4-2D50-3336C214576B"/>
+<colUsage columnID="9CA6A5C9-2C54-865D-8597-026CA43AD24F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F3064FC9-5C71-5338-A8B8-EF2D904D6F2F" name="Relation_4_Emprendedor_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>EC975E6C-AA48-3695-6114-3872281D1E9B</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1587C931-7E52-30A4-2D50-3336C214576B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="01E62646-0532-D1AD-5893-115DA3672EB4" name="Relation_4_Equipo_Fundador_FK">
+<createdBy>pablo</createdBy>
+<createdTime>2026-02-01 01:15:49 UTC</createdTime>
+<generatorID>EC975E6C-AA48-3695-6114-3872281D1E9B</generatorID>
+<ownerDesignName>AAA</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9CA6A5C9-2C54-865D-8597-026CA43AD24F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
